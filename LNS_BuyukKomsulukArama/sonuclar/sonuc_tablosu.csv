@@ -1,0 +1,11 @@
+Yöntem,En iyi,Ortalama,Standart sapma,En iyi sapma (%),Ortalama sapma (%),Süre (s/koşu)
+Rastgele tur,154581,170852.7,7315.3,626.35,702.8,0.0
+En yakın komşu,25647,26694.7,660.3,20.51,25.43,0.0
+En yakın komşu + 2-opt,21703,22263.8,440.1,1.98,4.61,0.003
+Genetik algoritma (derste),27139,29381.3,1455.7,27.52,38.06,3.005
+"LNS (rastgele sökme, %10)",21603,22742.4,807.2,1.51,6.86,3.003
+"LNS (rastgele sökme, %20)",21373,22489.4,677.0,0.43,5.67,3.003
+"LNS (rastgele sökme, %30)",21282,22157.8,644.6,0.0,4.12,3.001
+"LNS (yakınlık sökme, %10)",21282,22117.0,643.1,0.0,3.92,3.003
+"LNS (yakınlık sökme, %20)",21282,21642.8,361.3,0.0,1.7,3.002
+"LNS (yakınlık sökme, %30) [berlin52'de seçilen]",21282,21759.6,369.0,0.0,2.24,3.001
